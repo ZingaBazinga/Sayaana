@@ -541,20 +541,20 @@ body {
 }
 
 /* ============================================
-   ВКУСНЫЕ РАЗМИНКИ
+   ОНЛАЙН-ТЕСТЫ
    ============================================ */
 
-.warmups-page {
+.online-tests-page {
     max-width: 900px;
     margin: 0 auto;
 }
 
-.warmups-header {
+.online-tests-header {
     text-align: center;
     margin-bottom: 24px;
 }
 
-.warmups-kicker {
+.online-tests-kicker {
     color: var(--accent);
     font-size: 1rem;
     font-weight: bold;
@@ -562,16 +562,16 @@ body {
     letter-spacing: 0.08em;
 }
 
-.warmups-header h2 {
+.online-tests-header h2 {
     margin: 8px 0 12px;
     color: var(--text-primary);
 }
 
-.warmups-header p:last-child {
+.online-tests-header p:last-child {
     color: var(--text-secondary);
 }
 
-.warmups-progress {
+.online-tests-progress {
     margin-bottom: 16px;
     padding: 12px 16px;
     background: white;
@@ -580,35 +580,35 @@ body {
     text-align: center;
 }
 
-.warmups-list {
+.online-tests-list {
     display: grid;
     gap: 16px;
 }
 
-.warmup-card {
+.online-test-card {
     background: white;
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 20px;
 }
 
-.warmup-card h3 {
+.online-test-card h3 {
     color: var(--accent);
     margin-bottom: 8px;
 }
 
-.warmup-question {
+.online-test-question {
     margin-bottom: 16px;
     line-height: 1.5;
 }
 
-.warmup-options {
+.online-test-options {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
-.warmup-option {
+.online-test-option {
     border: 1px solid var(--accent-light);
     background: var(--bg-color);
     color: var(--text-primary);
@@ -619,28 +619,28 @@ body {
     font-size: 1rem;
 }
 
-.warmup-option:hover:not(:disabled) {
+.online-test-option:hover:not(:disabled) {
     background: var(--accent);
     color: white;
 }
 
-.warmup-option.correct {
+.online-test-option.correct {
     background: #dff2df;
     border-color: #4d8b4d;
     color: #315f31;
 }
 
-.warmup-option.wrong {
+.online-test-option.wrong {
     background: #f8dddd;
     border-color: #b85b5b;
     color: #7b3030;
 }
 
-.warmup-option:disabled {
+.online-test-option:disabled {
     cursor: default;
 }
 
-.warmup-result {
+.online-test-result {
     margin-top: 14px;
     font-weight: bold;
 }
@@ -653,14 +653,14 @@ body {
     color: #7b3030;
 }
 
-.warmup-tabs {
+.online-test-tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     margin-bottom: 16px;
 }
 
-.warmup-tab {
+.online-test-tab {
     border: 1px solid var(--border);
     background: white;
     color: var(--text-primary);
@@ -671,25 +671,25 @@ body {
     font-size: 1rem;
 }
 
-.warmup-tab.active {
+.online-test-tab.active {
     background: var(--accent);
     border-color: var(--accent);
     color: white;
 }
 
-.warmup-section-note {
+.online-test-section-note {
     margin-bottom: 16px;
     color: var(--text-secondary);
     line-height: 1.5;
 }
 
-.warmup-form {
+.online-test-form {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
-.warmup-input {
+.online-test-input {
     flex: 1 1 220px;
     min-width: 0;
     border: 1px solid var(--accent-light);
@@ -701,7 +701,7 @@ body {
     color: var(--text-primary);
 }
 
-.warmup-check {
+.online-test-check {
     border: none;
     background: var(--accent);
     color: white;
@@ -712,29 +712,29 @@ body {
     font-size: 1rem;
 }
 
-.warmup-check:disabled,
-.warmup-input:disabled {
+.online-test-check:disabled,
+.online-test-input:disabled {
     cursor: default;
     opacity: 0.85;
 }
 
-.warmup-given {
+.online-test-given {
     font-weight: bold;
     letter-spacing: 0.04em;
     text-transform: uppercase;
 }
 
-.warmup-blank + .warmup-blank {
+.online-test-blank + .online-test-blank {
     margin-top: 12px;
 }
 
-.warmup-blank-label {
+.online-test-blank-label {
     margin-bottom: 8px;
     color: var(--text-secondary);
     font-size: 0.95rem;
 }
 
-.warmup-explanation {
+.online-test-explanation {
     display: block;
     margin-top: 8px;
     font-weight: normal;
@@ -744,6 +744,75 @@ body {
 .feature-card a {
     color: inherit;
     text-decoration: none;
+}
+
+/* ============================================
+   ВКУСНЫЕ РАЗМИНКИ
+   ============================================ */
+
+.warmups-gallery,
+.worksheets-page,
+.recipe-cards-page {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.warmups-gallery-header,
+.worksheets-header,
+.recipe-cards-header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.warmups-gallery-header h2,
+.worksheets-header h2,
+.recipe-cards-header h2 {
+    margin-bottom: 8px;
+    color: var(--text-primary);
+}
+
+.warmups-gallery-header p,
+.worksheets-header p,
+.recipe-cards-header p {
+    color: var(--text-secondary);
+}
+
+.warmups-gallery-section,
+.worksheets-section,
+.recipe-cards-section {
+    margin-bottom: 32px;
+}
+
+.warmups-gallery-section h3,
+.worksheets-section h3,
+.recipe-cards-section h3 {
+    margin-bottom: 16px;
+    color: var(--accent);
+}
+
+.warmup-cards,
+.worksheets-list,
+.recipe-cards-list {
+    display: grid;
+    gap: 16px;
+}
+
+.warmup-figure,
+.worksheet-figure,
+.recipe-card-figure {
+    margin: 0;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.warmup-figure img,
+.worksheet-figure img,
+.recipe-card-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 /* ============================================

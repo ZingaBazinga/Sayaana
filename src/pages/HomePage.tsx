@@ -40,23 +40,29 @@ export default function HomePage() {
                         </h4>
                     </div>
                     <div className="feature-card">
-                        <h4>Авторские карточки с литературными рецептами</h4>
+                        <Link to="/recipe-cards">
+                            <h4>Авторские карточки с литературными рецептами</h4>
+                        </Link>
                     </div>
                     <div className="feature-card">
                         <h4>Вкусные рабочие листы для 5-9 классов</h4>
                     </div>
                     <div className="feature-card">
-                        <h4>
-                            Рабочие листы по разделам русского языка (
-                            прошлогодние)
-                        </h4>
-                    </div>
-                    <div className="feature-card">
-                        <h4>Онлайн-тесты</h4>
+                        <Link to="/worksheets">
+                            <h4>
+                                Рабочие листы по разделам русского языка (
+                                прошлогодние)
+                            </h4>
+                        </Link>
                     </div>
                     <div className="feature-card">
                         <Link to="/warmups">
                             <h4>Вкусные разминки</h4>
+                        </Link>
+                    </div>
+                    <div className="feature-card">
+                        <Link to="/online-tests">
+                            <h4>Онлайн-тесты</h4>
                         </Link>
                     </div>
                 </div>
