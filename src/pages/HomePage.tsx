@@ -34,10 +34,12 @@ export default function HomePage() {
                 <h3>Что вы найдете на этом сайте</h3>
                 <div className="features-grid">
                     <div className="feature-card">
-                        <h4>
-                            Отрывки из художественных произведений с названиями
-                            блюд
-                        </h4>
+                        <Link to="/literary-excerpts">
+                            <h4>
+                                Отрывки из художественных произведений с
+                                названиями блюд
+                            </h4>
+                        </Link>
                     </div>
                     <div className="feature-card">
                         <Link to="/recipe-cards">
@@ -45,7 +47,9 @@ export default function HomePage() {
                         </Link>
                     </div>
                     <div className="feature-card">
-                        <h4>Вкусные рабочие листы для 5-9 классов</h4>
+                        <Link to="/tasty-worksheets">
+                            <h4>Вкусные рабочие листы для 5-9 классов</h4>
+                        </Link>
                     </div>
                     <div className="feature-card">
                         <Link to="/worksheets">

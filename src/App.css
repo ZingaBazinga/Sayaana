@@ -752,39 +752,49 @@ body {
 
 .warmups-gallery,
 .worksheets-page,
-.recipe-cards-page {
+.tasty-worksheets-page,
+.recipe-cards-page,
+.literary-excerpts-page {
     max-width: 900px;
     margin: 0 auto;
 }
 
 .warmups-gallery-header,
 .worksheets-header,
-.recipe-cards-header {
+.tasty-worksheets-header,
+.recipe-cards-header,
+.literary-excerpts-header {
     text-align: center;
     margin-bottom: 32px;
 }
 
 .warmups-gallery-header h2,
 .worksheets-header h2,
-.recipe-cards-header h2 {
+.tasty-worksheets-header h2,
+.recipe-cards-header h2,
+.literary-excerpts-header h2 {
     margin-bottom: 8px;
     color: var(--text-primary);
 }
 
 .warmups-gallery-header p,
 .worksheets-header p,
-.recipe-cards-header p {
+.tasty-worksheets-header p,
+.recipe-cards-header p,
+.literary-excerpts-header p {
     color: var(--text-secondary);
 }
 
 .warmups-gallery-section,
 .worksheets-section,
+.tasty-worksheets-section,
 .recipe-cards-section {
     margin-bottom: 32px;
 }
 
 .warmups-gallery-section h3,
 .worksheets-section h3,
+.tasty-worksheets-section h3,
 .recipe-cards-section h3 {
     margin-bottom: 16px;
     color: var(--accent);
@@ -792,9 +802,58 @@ body {
 
 .warmup-cards,
 .worksheets-list,
-.recipe-cards-list {
+.tasty-worksheets-list,
+.recipe-cards-list,
+.literary-excerpts-list {
     display: grid;
     gap: 16px;
+}
+
+.literary-excerpts-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.literary-excerpt-section {
+    margin-bottom: 32px;
+    padding: 24px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.literary-excerpt-section h3 {
+    margin-bottom: 12px;
+    color: var(--accent);
+    font-size: 1.15rem;
+    line-height: 1.4;
+}
+
+.literary-excerpt-dishes {
+    margin-bottom: 16px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.literary-excerpt-quote {
+    margin: 0;
+}
+
+.literary-excerpt-quote blockquote {
+    margin: 0;
+    padding: 16px 20px;
+    border-left: 4px solid var(--accent-light);
+    background: var(--bg-color);
+    font-style: italic;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+.literary-excerpt-quote figcaption {
+    margin-top: 8px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
 }
 
 .warmup-figure,
